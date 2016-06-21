@@ -1,0 +1,1 @@
+Content on this site is licensed under a [Creative Commons Attribution-Share Alike 3.0 United States License](http://creativecommons.org/licenses/by-sa/3.0/us/)
