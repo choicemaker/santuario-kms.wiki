@@ -4,14 +4,12 @@ Here is a rough list of development priorities.
 
 1. [DONE] Implement basic command line functionality as a separate application project. See [santuario-kms-app](https://github.com/choicemaker/santuario-kms-app).
 
-1. Remove dependencies on the choicemaker-util library
+1. [DONE] Remove dependencies on the choicemaker-util library
 
-   The choicemaker-util jar is not publicly available, so the GitHub projects won't build as published.
+   Copied selected classes and methods to a local package, com.choicemaker.utilcopy01, that is meant for internal use only by the `santuario-kms` and `santuario-kms-app` projects.
 
-1. Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0" to something like "0.1.0"
+1. [DONE} Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0" to "0.1.0"
 
-   These projects are way too immature to label as 1.0!
- 
 1. Publish the `santuario-kms` and `santuario-kms-app` JAR files to a public Maven repository
  
 1. More documentation -- a never-ending opportunity!
