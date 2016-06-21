@@ -8,9 +8,9 @@ Here is a rough list of development priorities.
 
    Copied selected classes and methods to a local package, com.choicemaker.utilcopy01, that is meant for internal use only by the `santuario-kms` and `santuario-kms-app` projects.
 
-1. [DONE} Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0" to "0.1.0"
+1. [DONE] Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0" to "0.1.0"
 
-1. Publish the `santuario-kms` and `santuario-kms-app` JAR files to a public Maven repository
+1. [DONE] Publish the `santuario-kms` and `santuario-kms-app` JAR files to ~~a public Maven repository~~ to GitHub releases
  
 1. Integration into ChoiceMaker applications
 
