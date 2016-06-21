@@ -1,6 +1,6 @@
 Quickstart:
 
-1. Download or build the santuario-kms-app.jar
+1. Download or build the [santuario-kms-app](https://github.com/choicemaker/santuario-kms-app) JAR file
 
    Both download and building are problematic right now, but should be fixed shortly. (Famous last words...)
 
