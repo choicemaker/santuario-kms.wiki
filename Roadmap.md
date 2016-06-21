@@ -8,11 +8,11 @@ Here is a rough list of development priorities.
 
    The choicemaker-util jar is not publicly available, so the GitHub projects won't build as published.
 
-1. Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0-SNAPSHOT" to something like "0.1.0-SNAPSHOT"
+1. Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0" to something like "0.1.0"
 
    These projects are way too immature to label as 1.0!
  
-1. Publish `santuario-kms` and `santuario-kms-app` JAR files to a public Maven repository
+1. Publish the `santuario-kms` and `santuario-kms-app` JAR files to a public Maven repository
  
 1. More documentation -- a never-ending opportunity!
 
