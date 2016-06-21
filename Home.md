@@ -1,8 +1,6 @@
 Welcome to the santuario-kms wiki!
 
-As all wikis are, this wiki is a work in progress. Contributions are welcome. Please contact dev@choicemaker.com for details.
-
-[Santuario-KMS command line application](https://github.com/choicemaker/santuario-kms-app)
+As all wikis are, this wiki is a work in progress. Contributions are welcome. Contact dev@choicemaker.com for details.
 
 [Quickstart](Quickstart)
 
@@ -10,4 +8,4 @@ As all wikis are, this wiki is a work in progress. Contributions are welcome. Pl
 
 [References](References)
 
-
+Also, please see the related [santuario-kms-app project](https://github.com/choicemaker/santuario-kms-app).
