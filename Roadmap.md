@@ -4,6 +4,22 @@ Here is a rough list of development priorities.
 
 1. [DONE] Implement basic command line functionality as a separate application project. See [santuario-kms-app](https://github.com/choicemaker/santuario-kms-app).
 
+1. More documentation -- a never-ending opportunity!
+
+   * High-level overview of the santuario-kms and santuario-kms-app software
+
+   * Detailed build and directions
+
+   * Detailed installation instructions
+
+   * Detail configuration instructions
+
+   * Background information on XML Encryption and XML Signature, particularly on knowns ways XML Encryption can be broken
+
+   * Background information on AWS KMS and AWS Identity and Access Management (AWS IAM)
+
+   * Other topics as they arise...
+
 1. Removal of dependencies on the choicemaker-util library
 
    The choicemaker-util jar is not publicly available, so the GitHub projects won't build as published.
