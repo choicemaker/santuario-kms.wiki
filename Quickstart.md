@@ -1,10 +1,6 @@
 Quickstart:
 
-1. Download or build the [santuario-kms-app](https://github.com/choicemaker/santuario-kms-app) JAR file
-
-   Downloading is problematic right now, but fixing it is on the [Roadmap](Roadmap). There are no public downloads available for the `santuario-kms` or `santuario-kms-app` projects. This is will be fixed by submitting a deployment request to a public maven respository.
-
-   This item will be updated as the build and download issues are addressed. (Last update on 2016-06-21.)
+1. [Download](https://github.com/choicemaker/santuario-kms-app/releases) or build the [santuario-kms-app](https://github.com/choicemaker/santuario-kms-app) JAR file
 
 2. Create a managed AWS user
 
