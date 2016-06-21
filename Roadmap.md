@@ -4,6 +4,16 @@ Here is a rough list of development priorities.
 
 1. [DONE] Implement basic command line functionality as a separate application project. See [santuario-kms-app](https://github.com/choicemaker/santuario-kms-app).
 
+1. Remove dependencies on the choicemaker-util library
+
+   The choicemaker-util jar is not publicly available, so the GitHub projects won't build as published.
+
+1. Revise the `santuario-kms` and `santuario-kms-app` artifact versions from "1.0-SNAPSHOT" to something like "0.1.0-SNAPSHOT"
+
+   These projects are way too immature to label as 1.0!
+ 
+1. Publish `santuario-kms` and `santuario-kms-app` JAR files to a public Maven repository
+ 
 1. More documentation -- a never-ending opportunity!
 
    * High-level overview of the santuario-kms and santuario-kms-app software
@@ -20,10 +30,6 @@ Here is a rough list of development priorities.
 
    * Other topics as they arise...
 
-1. Removal of dependencies on the choicemaker-util library
-
-   The choicemaker-util jar is not publicly available, so the GitHub projects won't build as published.
- 
 1. Escrow key
 
    The GitHub libraries use just AWS KMS for secret key management. They need to add RSA escrow keys as a fall back or alternative.
