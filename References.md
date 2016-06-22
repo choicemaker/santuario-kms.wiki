@@ -14,6 +14,10 @@ References
 
 7. [Colm O hEigeartaigh, Test Cases for integraton of Apache CXF with AWS KMS][7]
 
+8. [Tibor Jager and Juraj Somorovsky, "How To Break XML Encryption" (PDF). Association for Computing Machinery. 19 October 2011.][8]
+
+9. [Thomas Roessler, "Some notes on the recent XML Encryption attack"][9]
+
 [1]: https://www.w3.org/TR/2013/REC-xmlenc-core1-20130411/
 [2]: https://www.w3.org/TR/xmldsig-core/
 [3]: http://santuario.apache.org/streaming-xml-security.html
@@ -21,7 +25,8 @@ References
 [5]: http://coheigea.blogspot.com/2014/04/apache-santuario-xml-security-for-java.html
 [6]: https://github.com/coheigea/testcases/tree/master/apache/santuario
 [7]: https://github.com/coheigea/testcases/tree/master/apache/cxf/cxf-amazon-kms
-
+[8]: https://www.nds.rub.de/media/nds/veroeffentlichungen/2011/10/22/HowToBreakXMLenc.pdf
+[9]: https://www.w3.org/blog/2011/10/some-notes-on-the-recent-xml-e/
 
 ***
 
