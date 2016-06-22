@@ -25,3 +25,8 @@ Some important steps for protecting sensitive data are:
 10. Archive encryption keys in secure password vaults, separate from the data repositories.
 
 The point of the `santuario-kms` library is to assist with goals 4, 5, 6 and 7 when dealing with XML data. The other goals can be achieved through simple care (goals 1, 2 and 3), straightforward configuration of work environments (goals 2, 3, 8 and 9) and by purchasing an inexpensive, but secure software solutions (goals 9 and 10).
+
+
+***
+
+[HOME](Home)
