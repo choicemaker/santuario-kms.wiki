@@ -24,7 +24,7 @@ Here is a rough list of development priorities.
 
    * High-level overview of the santuario-kms and santuario-kms-app software
 
-   * Detailed build and directions
+   * Detailed build directions
 
    * Detailed installation instructions
 
