@@ -18,3 +18,8 @@ Even with these steps, vulnerabilities can remain with poor enforcement of secur
 
 [8]: https://www.nds.rub.de/media/nds/veroeffentlichungen/2011/10/22/HowToBreakXMLenc.pdf
 [9]: https://www.w3.org/blog/2011/10/some-notes-on-the-recent-xml-e/
+
+
+***
+
+[HOME](Home)
