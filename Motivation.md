@@ -46,7 +46,7 @@ A concrete demonstration of an attack on XML Encryption is described by Tibor Ja
 
 2. Use both encryption and signing should be used to secure sensitive data.
 
-3. Reject cipher text that appears modified, if detected by encryption algorithm (i.e. AES-GCM) or by the signature.
+3. Reject cipher text that appears modified, if detected by the encryption algorithm (i.e. AES-GCM) or by the signature.
 
 Even with these steps, vulnerabilities can remain with poor enforcement of security policies, or poor implementations. As a result, XML encryption and signing should not be regarded as a panacea. Encrypted and signed data should be kept in secure, access-controlled environments and never released to environments where access is not closely controlled. Encrypted and signed data should be viewed as one layer of security that is part of a multi-tiered security scheme.
 
