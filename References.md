@@ -18,6 +18,8 @@ References
 
 9. [Thomas Roessler, "Some notes on the recent XML Encryption attack", 24 October 2011][9]
 
+10. [OpenSSL][10]
+
 [1]: https://www.w3.org/TR/2013/REC-xmlenc-core1-20130411/
 [2]: https://www.w3.org/TR/xmldsig-core/
 [3]: http://santuario.apache.org/streaming-xml-security.html
@@ -27,6 +29,7 @@ References
 [7]: https://github.com/coheigea/testcases/tree/master/apache/cxf/cxf-amazon-kms
 [8]: https://www.nds.rub.de/media/nds/veroeffentlichungen/2011/10/22/HowToBreakXMLenc.pdf
 [9]: https://www.w3.org/blog/2011/10/some-notes-on-the-recent-xml-e/
+[10]: https://www.openssl.org/
 
 ***
 
