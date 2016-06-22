@@ -24,7 +24,7 @@ Some important steps for protecting sensitive data are:
   
 10. Archive encryption keys in secure password vaults, separate from the data repositories.
 
-The point of the `santuario-kms` library is to assist with goals 4, 5, 6 and 7 when dealing with XML data. The other goals can be achieved through simple care (goals 1, 2 and 3), straightforward configuration of work environments (goals 2, 3, 8 and 9) and by purchasing an inexpensive, but secure software solutions (goals 9 and 10). The `santuario-kms` is not a magic bullet for data security, but rather one option for achieving parts of a data security solution.
+The point of the `santuario-kms` library is to assist with goals 4, 5, 6 and 7 when dealing with XML data. The other goals can be achieved through simple care (goals 1, 2 and 3), straightforward configuration of work environments (goals 2, 3, 8 and 9) and by purchasing an inexpensive, but secure software solutions (goals 9 and 10). The `santuario-kms` by itself is not a magic bullet for data security.
 
 There are industry standards published by the W3 Consortium for encrypting and signing XML data. (See the [References](References).)
 
@@ -40,8 +40,15 @@ By itself, XML Encryption is vulnerable to certain kinds of attack, depending on
 4. The attacker is able to force the server to use the same key (secret key by CBC-based attacks and server's private key by PKCS#1.5 attacks) for processing of the adapted ciphertext.
 5. The server attempting to decrypt the ciphertext in some way signals whether the decrypted text is well-formed or not.
 
-A concrete demonstration of an attack on XML Encryption is 
+A concrete demonstration of an attack on XML Encryption is described by Tibor Jager and Juraj Somorovsky in their article ["How To Break XML Encryption"][8]. Some ideas for defending against the attack are described in an [blog posting by Thomas Roessler][9]. Three recommendations are particularly relevant.
 
-Generally, both encryption and signing should be used to secure sensitive data. Some attacks on encrypted data work by adding deliberate errors to the data, and these attacks can be detected if the data is signed as well as encrypted.
+1. Use an an encryption mode for AES that guarantees both confidentiality and integrity; Roessler suggests AES-GCM (Galois/Counter Mode).
 
-Even with signing and encryption, vulnerabilities can remain with poor choices of encryption algorithms, poor enforcement of security policies, or poor implementations. As a result, XML encryption and signing should not be regarded as a panacea. Encrypted and signed data should be kept in secure, access-controlled environments and never released to environments where access is not closely controlled. Encrypted and signed data should be viewed as one layer of security that is part of a multi-tiered security scheme.
+2. Use both encryption and signing should be used to secure sensitive data.
+
+3. Reject cipher text that appears modified, if detected by encryption algorithm (i.e. AES-GCM) or by the signature.
+
+Even with these steps, vulnerabilities can remain with poor enforcement of security policies, or poor implementations. As a result, XML encryption and signing should not be regarded as a panacea. Encrypted and signed data should be kept in secure, access-controlled environments and never released to environments where access is not closely controlled. Encrypted and signed data should be viewed as one layer of security that is part of a multi-tiered security scheme.
+
+[8]: https://www.nds.rub.de/media/nds/veroeffentlichungen/2011/10/22/HowToBreakXMLenc.pdf
+[9]: https://www.w3.org/blog/2011/10/some-notes-on-the-recent-xml-e/
