@@ -25,27 +25,3 @@ Some important steps for protecting sensitive data are:
 10. Archive encryption keys in secure password vaults, separate from the data repositories.
 
 The point of the `santuario-kms` library is to assist with goals 4, 5, 6 and 7 when dealing with XML data. The other goals can be achieved through simple care (goals 1, 2 and 3), straightforward configuration of work environments (goals 2, 3, 8 and 9) and by purchasing an inexpensive, but secure software solutions (goals 9 and 10).
-
-
-Caveats
-
-The `santuario-kms` by itself is not a magic bullet for data security, because XML Encryption is vulnerable to certain kinds of attack, depending on the encryption algorithm used. The 2013 XML Encryption specification list some general conditions that enable attack against XML encryption:
-
-1. The attacker knows about the format of the cleartext.
-2. The attacker is able to submit substantial numbers of ciphertext messages.
-3. The attacker is able to send arbitrary ciphertext, based on previous results.
-4. The attacker is able to force the server to use the same key (secret key by CBC-based attacks and server's private key by PKCS#1.5 attacks) for processing of the adapted ciphertext.
-5. The server attempting to decrypt the ciphertext in some way signals whether the decrypted text is well-formed or not.
-
-A concrete demonstration of an attack on XML Encryption is described by Tibor Jager and Juraj Somorovsky in their article ["How To Break XML Encryption"][8]. Some ideas for defending against the attack are described in an [blog posting by Thomas Roessler][9]. Three recommendations are particularly relevant.
-
-1. Use an an encryption mode for AES that guarantees both confidentiality and integrity; Roessler suggests AES-GCM (Galois/Counter Mode).
-
-2. Use both encryption and signing should be used to secure sensitive data.
-
-3. Reject cipher text that appears modified, if detected by the encryption algorithm (i.e. AES-GCM) or by the signature.
-
-Even with these steps, vulnerabilities can remain with poor enforcement of security policies, or poor implementations. As a result, XML encryption and signing should not be regarded as a panacea. Encrypted and signed data should be kept in secure, access-controlled environments and never released to environments where access is not closely controlled. Encrypted and signed data should be viewed as one layer of security that is part of a multi-tiered security scheme.
-
-[8]: https://www.nds.rub.de/media/nds/veroeffentlichungen/2011/10/22/HowToBreakXMLenc.pdf
-[9]: https://www.w3.org/blog/2011/10/some-notes-on-the-recent-xml-e/
