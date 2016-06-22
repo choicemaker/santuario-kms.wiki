@@ -32,9 +32,15 @@ There are industry standards published by the W3 Consortium for encrypting and s
  
 * XML Signature, also called XMLDSig, XML-DSig,  or XML-Sig, is a specification published first in 2002 and then updated in 2008.
 
-By itself, XML Encryption is vulnerable to certain kinds of attack, depending on the encryption algorithm used. The 2013 XML Encryption document list some general conditions that enable attack against XML encryption:
+By itself, XML Encryption is vulnerable to certain kinds of attack, depending on the encryption algorithm used. The 2013 XML Encryption specification list some general conditions that enable attack against XML encryption:
 
+1. The attacker knows about the format of the cleartext.
+2. The attacker is able to submit substantial numbers of ciphertext messages.
+3. The attacker is able to send arbitrary ciphertext, based on previous results.
+4. The attacker is able to force the server to use the same key (secret key by CBC-based attacks and server's private key by PKCS#1.5 attacks) for processing of the adapted ciphertext.
+5. The server attempting to decrypt the ciphertext in some way signals whether the decrypted text is well-formed or not.
 
+A concrete demonstration of an attack on XML Encryption is 
 
 Generally, both encryption and signing should be used to secure sensitive data. Some attacks on encrypted data work by adding deliberate errors to the data, and these attacks can be detected if the data is signed as well as encrypted.
 
