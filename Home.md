@@ -2,6 +2,8 @@ Welcome to the santuario-kms wiki!
 
 As all wikis are, this wiki is a work in progress. Contributions are welcome. Contact dev@choicemaker.com for details.
 
+[Motivation](Motivation)
+
 [Quickstart](Quickstart)
 
 [Roadmap](Roadmap)
