@@ -24,15 +24,12 @@ Some important steps for protecting sensitive data are:
   
 10. Archive encryption keys in secure password vaults, separate from the data repositories.
 
-The point of the `santuario-kms` library is to assist with goals 4, 5, 6 and 7 when dealing with XML data. The other goals can be achieved through simple care (goals 1, 2 and 3), straightforward configuration of work environments (goals 2, 3, 8 and 9) and by purchasing an inexpensive, but secure software solutions (goals 9 and 10). The `santuario-kms` by itself is not a magic bullet for data security.
+The point of the `santuario-kms` library is to assist with goals 4, 5, 6 and 7 when dealing with XML data. The other goals can be achieved through simple care (goals 1, 2 and 3), straightforward configuration of work environments (goals 2, 3, 8 and 9) and by purchasing an inexpensive, but secure software solutions (goals 9 and 10).
 
-There are industry standards published by the W3 Consortium for encrypting and signing XML data. (See the [References](References).)
 
-* XML Encryption, also known as XML-Enc, is a specification published first as version 1.0 in 2002 and then updated as version 1.1 in 2013.
- 
-* XML Signature, also called XMLDSig, XML-DSig,  or XML-Sig, is a specification published first in 2002 and then updated in 2008.
+Caveats
 
-By itself, XML Encryption is vulnerable to certain kinds of attack, depending on the encryption algorithm used. The 2013 XML Encryption specification list some general conditions that enable attack against XML encryption:
+The `santuario-kms` by itself is not a magic bullet for data security, because XML Encryption is vulnerable to certain kinds of attack, depending on the encryption algorithm used. The 2013 XML Encryption specification list some general conditions that enable attack against XML encryption:
 
 1. The attacker knows about the format of the cleartext.
 2. The attacker is able to submit substantial numbers of ciphertext messages.
