@@ -4,6 +4,10 @@ As all wikis are, this wiki is a work in progress. Contributions are welcome. Co
 
 [Motivation](Motivation)
 
+[Building blocks](Building-blocks)
+
+[Caveats](Caveats)
+
 [Quickstart](Quickstart)
 
 [Roadmap](Roadmap)
