@@ -8,7 +8,7 @@ Some important steps for protecting sensitive data are:
  
 3. Work with sensitive data only on encrypted volumes, in case a machine is lost or stolen.
  
-4. Keep sensitive data encrypted while it is at rest. or in transit.
+4. Keep sensitive data encrypted while it is at rest.
 
 5. Keep sensitive data encrypted while it is in transit.
  
