@@ -42,7 +42,7 @@ Here is a rough list of development priorities.
  
 1. Installer
 
-   Once escrow keys are introduced, BouncyCastle libraries will need to be part of the classpath. At that point, it will be convenient to install the libraries and a Bash scripts that knows how to find them and add them to the class path.
+   Once escrow keys are introduced, BouncyCastle libraries will need to be part of the classpath. At that point, it will be convenient to install the libraries and a Bash script that knows how to find them and add them to the class path.
  
 1. STaX
 
