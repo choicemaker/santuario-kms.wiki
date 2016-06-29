@@ -12,11 +12,11 @@ Here is a rough list of development priorities.
 
 1. [DONE] Publish the `santuario-kms` and `santuario-kms-app` JAR files to ~~a public Maven repository~~ to GitHub releases
  
-1. Integration into ChoiceMaker applications
+1. [STARTED] Integration into ChoiceMaker applications
 
    There are two ways to look at the benefits of this goal. First, from the standpoint of this public project, incorporating santuario-kms functionality into ChoiceMaker software helps ensure continued maintenance of this project, since ChoiceMaker products will come to depend on it. Second, from ChoiceMaker's standpoint, using the santuario-kms libraries will provide a means for encrypting sensitive data, which would add significant value to ChoiceMaker software. There are two at least two new plugins that would be valuable to add to ChoiceMaker applications:
 
-  * An encrypted ChoiceMaker Marked Record Pair Source (MRPS)
+  * [DONE] An encrypted ChoiceMaker Marked Record Pair Source (MRPS)
 
   * An encrypted ChoiceMaker Record Source (RS)
 
